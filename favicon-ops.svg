@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32" width="32" height="32">
+  <!-- OW Operations Favicon (ow-gold base + ow-dark icon) -->
+  <rect width="32" height="32" rx="6" fill="#FFAB40"/>
+  <!-- 漏斗 (Funnel) アイコン -->
+  <path d="M 6 8 L 26 8 L 19 18 L 19 25 L 13 25 L 13 18 Z"
+        fill="none" stroke="#212121" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round"/>
+</svg>

@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32" width="32" height="32">
+  <!-- OW Master Favicon (ow-gold-deep base + ow-gold-light DB/key icon) -->
+  <rect width="32" height="32" rx="6" fill="#D98A1E"/>
+  <!-- DB アイコン (3層 シリンダ) -->
+  <ellipse cx="16" cy="9" rx="9" ry="2.5" fill="none" stroke="#F5E6B8" stroke-width="2"/>
+  <path d="M 7 9 L 7 16 C 7 17.4 11 18.5 16 18.5 C 21 18.5 25 17.4 25 16 L 25 9"
+        fill="none" stroke="#F5E6B8" stroke-width="2" stroke-linejoin="round"/>
+  <path d="M 7 16 L 7 23 C 7 24.4 11 25.5 16 25.5 C 21 25.5 25 24.4 25 23 L 25 16"
+        fill="none" stroke="#F5E6B8" stroke-width="2" stroke-linejoin="round"/>
+</svg>
